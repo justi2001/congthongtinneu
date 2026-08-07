@@ -293,15 +293,64 @@ const KetQuaHocTap: React.FC = () => {
     }
   ];
 
+  // HK01 - Năm học 2025-2026
   const year2025Subjects: Subject[] = [
-    { id: 16, code: 'CNTT1128', name: 'Cơ sở lập trình', credits: 3, passed: false, details: [] },
-    { id: 17, code: 'DTKT1154', name: 'Kinh tế đầu tư', credits: 3, passed: false, details: [] },
-    { id: 18, code: 'GDTC1051', name: 'Bóng chuyền 3', credits: 2, passed: false, isEnglish: true, details: [] },
-    { id: 19, code: 'LLNL1106', name: 'Kinh tế chính trị Mác - Lênin', credits: 2, passed: false, details: [] },
-    { id: 20, code: 'PTKT1128', name: 'Kinh tế phát triển', credits: 3, passed: false, details: [] },
-    { id: 21, code: 'PTKT1128', name: 'Kinh tế phát triển', credits: 3, passed: false, details: [] },
-    { id: 22, code: 'TKKD1102', name: 'Lý thuyết thống kê 2', credits: 3, passed: false, details: [] },
-    { id: 23, code: 'TMKQ1123', name: 'Kinh tế quốc tế', credits: 3, passed: false, details: [] },
+    { id: 16, code: 'CNTT1128', name: 'Cơ sở lập trình', credits: 3, grade10: 7.90, grade4: 3.0, letterGrade: 'B', passed: true, details: [] },
+    { id: 17, code: 'DTKT1154', name: 'Kinh tế đầu tư', credits: 3, grade10: 8.1, grade4: 3.5, letterGrade: 'B+', passed: true, details: [] },
+    { id: 18, code: 'GDTC1051', name: 'Bóng chuyền 3', credits: 2, grade10: 8.10, grade4: 3.5, letterGrade: 'B+', passed: true, isEnglish: true, details: [] },
+    { id: 19, code: 'LLNL1106', name: 'Kinh tế chính trị Mác - Lênin', credits: 2, grade10: 8.90, grade4: 4, letterGrade: 'A', passed: true, details: [] },
+    { id: 20, code: 'PTKT1128', name: 'Kinh tế phát triển', credits: 3, grade10: 8.30, grade4: 3.5, letterGrade: 'B+', passed: true, details: [] },
+    { id: 21, code: 'PTKT1128', name: 'Kinh tế phát triển', credits: 3, grade10: 8.30, grade4: 3.5, letterGrade: 'B+', passed: true, details: [] },
+    { id: 22, code: 'TKKD1102', name: 'Lý thuyết thống kê 2', credits: 3, grade10: 7.80, grade4: 3.0, letterGrade: 'B', passed: true, details: [] },
+    { id: 23, code: 'TMKQ1123', name: 'Kinh tế quốc tế', credits: 3, grade10: 8.70, grade4: 4, letterGrade: 'A', passed: true, details: [] },
+  ];
+
+  // HK02 - Năm học 2025-2026
+  const year2025HK01Stats = {
+  passedCredits: 17,
+  failedCredits: 0,
+  gpa10: 8.42,
+  gpa4: 3.37,
+  cumulativeCredits:55,
+  cumulativeGpa10: 8.42,
+  cumulativeGpa4: 3.37,
+  trainingLevel: '80 - Xếp loại (RL): Tốt',
+};
+  const year2025HK02Subjects: Subject[] = [
+    { id: 24, code: 'KTKE1101', name: 'Nguyên lý kế toán', credits: 3, grade10: 7.90, grade4: 3.0, letterGrade: 'B', passed: true, details: [] },
+    { id: 25, code: 'TKKD1130', name: 'Lý thuyết thống kê 3',credits: 3, grade10: 8.20, grade4: 3.5, letterGrade: 'B+', passed: true, details: [] },
+    { 
+      id: 26, 
+      code: 'TKKT1103', 
+      name: 'Điều tra xã hội học', 
+      credits: 3, 
+      grade10: 8.50, 
+      grade4: 4.0, 
+      letterGrade: 'A', 
+      passed: true, 
+      details: [] 
+    },
+  ];
+
+  const year2025HK02Stats = {
+    passedCredits: 9,
+    failedCredits: 0,
+    gpa10: 8.50,
+    gpa4: 3.43,
+    cumulativeCredits: 64,
+    cumulativeGpa10: 8.50,
+    cumulativeGpa4: 3.43,
+  };
+
+  // HK01 - Năm học 2026-2027 (chưa có điểm)
+  const year2026HK01Subjects: Subject[] = [
+    { id: 27, code: 'LLTT1101', name: 'Tư tưởng Hồ Chí Minh', credits: 2, passed: false, details: [] },
+    { id: 28, code: 'MTKT1104', name: 'Kinh tế và quản lý môi trường', credits: 3, passed: false, details: [] },
+    { id: 29, code: 'TKKD1131', name: 'Thống kê tài chính và bảo hiểm', credits: 3, passed: false, details: [] },
+    { id: 30, code: 'TKKD1132', name: 'Chuyên đề thực tế - Thống kê kinh tế', credits: 4, passed: false, details: [] },
+    { id: 31, code: 'TKKT1101', name: 'Hệ thống tài khoản quốc gia', credits: 3, passed: false, details: [] },
+    { id: 32, code: 'TKKT1126', name: 'Tiếng Anh ngành Thống kê kinh tế', credits: 3, passed: false, isEnglish: true, details: [] },
+    { id: 33, code: 'TKKT1133', name: 'Phân tích dữ liệu 1', credits: 3, passed: false, details: [] },
   ];
 
   const toggleSubjectDetails = (subjectId: number) => {
@@ -313,12 +362,12 @@ const KetQuaHocTap: React.FC = () => {
   };
 
   const totalStats = {
-    totalCredits: 58,
-    passedCredits: 38,
-    gpa10Overall: 7.1,
-    gpa4Overall: 2.84,
-    cumulativeGpa10: 7.1,
-    cumulativeGpa4: 2.84
+    totalCredits: 64,
+    passedCredits: 64,
+    gpa10Overall: 8.10,
+    gpa4Overall: 3.24,
+    cumulativeGpa10: 8.10,
+    cumulativeGpa4: 3.24
   };
 
   const renderSubjectRow = (subject: Subject, index: number, globalIndex: number) => (
@@ -334,14 +383,12 @@ const KetQuaHocTap: React.FC = () => {
         <td className="px-4 py-3 text-left">{subject.grade4 || ''}</td>
         <td className="px-4 py-3 text-left">{subject.letterGrade}</td>
         <td className="px-4 py-3 text-left">
-          {/* {subject.passed ? (
-            <Check className="w-5 h-5 text-green-600 mx-auto" />
-          ) : (
-            <X className="w-5 h-5 text-red-600 mx-auto" />
-          )} */}
           {subject.passed && (
-  <Check className="w-5 h-5 text-green-600 mx-auto" />
-)}
+            <Check className="w-5 h-5 text-green-600 mx-auto" />
+          )}
+          {!subject.passed && subject.letterGrade && (
+            <X className="w-5 h-5 text-red-600 mx-auto" />
+          )}
         </td>
         <td className="px-4 py-3"></td>
         <td className="px-4 py-3 text-center">
@@ -441,7 +488,7 @@ const KetQuaHocTap: React.FC = () => {
     </React.Fragment>
   );
 
-  return (
+return (
     <div className="max-w-7xl mx-auto p-6 bg-gray-50 min-h-screen">
       {/* Header */}
       <div className="bg-white rounded-lg shadow-sm mb-6">
@@ -451,7 +498,7 @@ const KetQuaHocTap: React.FC = () => {
           </div>
           <h1 className="text-2xl font-semibold text-blue-600">Kết quả học tập</h1>
         </div>
-
+ 
         {/* Controls */}
         <div className="p-4 space-y-4">
               <label className="text-sm text-gray-600 mb-1 block">Chương trình đào tạo</label>
@@ -469,7 +516,7 @@ const KetQuaHocTap: React.FC = () => {
               In bảng điểm
             </button>
           </div>
-
+ 
           <div className="flex items-center space-x-6">
             <label className="flex items-center space-x-2">
               <input 
@@ -495,7 +542,7 @@ const KetQuaHocTap: React.FC = () => {
             </label>
           </div>
         </div>
-
+ 
         {/* Note */}
         <div className="bg-blue-50 p-4 m-4 rounded-md">
           <p className="text-sm text-blue-800">
@@ -516,7 +563,7 @@ const KetQuaHocTap: React.FC = () => {
           </div>
         </div>
       </div>
-
+ 
       {/* Academic Results Table */}
       <div className="bg-white rounded-lg shadow-sm overflow-hidden">
         {/* Table Header */}
@@ -573,7 +620,7 @@ const KetQuaHocTap: React.FC = () => {
                 renderSubjectRow(subject, index, index + 1)
               )}
             </tbody>
-
+ 
             <tr>
               <td colSpan={10} className="bg-blue-100 p-4">
           <div className="grid grid-cols-2 gap-4 text-sm">
@@ -591,8 +638,8 @@ const KetQuaHocTap: React.FC = () => {
           </div>
         </td>
             </tr>
-
-            {/* hk3 */}
+ 
+            {/* Năm học 2025-2026 */}
              <tr>
               <td colSpan={10} className="bg-orange-200 px-4 py-2 font-medium text-gray-800"> Năm học: 2025-2026</td>
             </tr>
@@ -604,11 +651,69 @@ const KetQuaHocTap: React.FC = () => {
                 renderSubjectRow(subject, index, index + 16)
               )}
             </tbody>
-
-            
+ 
+            <tr>
+              <td colSpan={10} className="bg-blue-100 p-4">
+                <div className="grid grid-cols-2 gap-4 text-sm">
+                  <div>
+                    <p>- Số tín chỉ đạt: {year2025HK01Stats.passedCredits} - Số tín chỉ không đạt: {year2025HK01Stats.failedCredits}</p>
+                    <p>- Điểm trung bình học kỳ (Hệ 10): {year2025HK01Stats.gpa10}</p>
+                    <p>- Điểm trung bình học kỳ (Hệ 4): {year2025HK01Stats.gpa4}</p>
+                  </div>
+                  <div>
+                    <p>- Số tín chỉ tích lũy: {year2025HK01Stats.cumulativeCredits}</p>
+                    <p>- Điểm trung bình tích lũy (Hệ 10): {year2025HK01Stats.cumulativeGpa10}</p>
+                    <p>- Điểm trung bình tích lũy (Hệ 4): {year2025HK01Stats.cumulativeGpa4}</p>
+                    <p>- Điểm rèn luyện: {year2025HK01Stats.trainingLevel}</p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+ 
+            {/* HK02 - Năm học 2025-2026 */}
+            <tr>
+              <td colSpan={10} className="bg-yellow-200 px-4 py-2 font-medium text-gray-800">  Học kỳ: HK02</td>
+            </tr>
+            <tbody>
+              {year2025HK02Subjects.map((subject, index) => 
+                renderSubjectRow(subject, index, index + 24)
+              )}
+            </tbody>
+ 
+            <tr>
+              <td colSpan={10} className="bg-blue-100 p-4">
+                <div className="grid grid-cols-2 gap-4 text-sm">
+                  <div>
+                    <p>- Số tín chỉ đạt: {year2025HK02Stats.passedCredits} - Số tín chỉ không đạt: {year2025HK02Stats.failedCredits}</p>
+                    <p>- Điểm trung bình học kỳ (Hệ 10): {year2025HK02Stats.gpa10}</p>
+                    <p>- Điểm trung bình học kỳ (Hệ 4): {year2025HK02Stats.gpa4}</p>
+                  </div>
+                  <div>
+                    <p>- Số tín chỉ tích lũy: {year2025HK02Stats.cumulativeCredits}</p>
+                    <p>- Điểm trung bình tích lũy (Hệ 10): {year2025HK02Stats.cumulativeGpa10}</p>
+                    <p>- Điểm trung bình tích lũy (Hệ 4): {year2025HK02Stats.cumulativeGpa4}</p>
+                    <p>- Điểm rèn luyện: - Xếp loại (RL):</p>
+                  </div>
+                </div>
+              </td>
+            </tr>
+ 
+            {/* Năm học 2026-2027 */}
+            <tr>
+              <td colSpan={10} className="bg-orange-200 px-4 py-2 font-medium text-gray-800"> Năm học: 2026-2027</td>
+            </tr>
+            <tr>
+              <td colSpan={10} className="bg-yellow-200 px-4 py-2 font-medium text-gray-800">  Học kỳ: HK01</td>
+            </tr>
+            <tbody>
+              {year2026HK01Subjects.map((subject, index) => 
+                renderSubjectRow(subject, index, index + 27)
+              )}
+            </tbody>
+ 
           </table>
         </div>   
-        {/* 2025-2026 Stats (Empty) */}
+        {/* 2026-2027 Stats (Empty - học kỳ đang diễn ra, chưa có điểm) */}
         <div className="bg-blue-100 p-4">
           <div className="grid grid-cols-2 gap-4 text-sm">
             <div>
@@ -624,12 +729,12 @@ const KetQuaHocTap: React.FC = () => {
             </div>
           </div>
         </div>
-
+ 
         {/* Overall Summary */}
         <div className="bg-orange-200 px-4 py-2 font-medium text-gray-800">
           Toàn khóa
         </div>
-
+ 
         <div className="bg-blue-100 p-4">
           <div className="grid grid-cols-2 gap-4 text-sm font-medium">
             <div>
