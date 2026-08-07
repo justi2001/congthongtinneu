@@ -633,7 +633,7 @@ return (
               <p>- Số tín chỉ tích lũy: {semesterData[1].stats.passedCredits + semesterData[0].stats.passedCredits}</p>
               <p>- Điểm trung bình tích lũy (Hệ 10): {semesterData[1].stats.cumulativeGpa10}</p>
               <p>- Điểm trung bình tích lũy (Hệ 4): {semesterData[1].stats.cumulativeGpa4}</p>
-              <p>- Điểm rèn luyện: - Xếp loại (RL):</p>
+              <p>- Điểm rèn luyện: 80 - Xếp loại (RL):Tốt</p>
             </div>
           </div>
         </td>
@@ -692,7 +692,7 @@ return (
                     <p>- Số tín chỉ tích lũy: {year2025HK02Stats.cumulativeCredits}</p>
                     <p>- Điểm trung bình tích lũy (Hệ 10): {year2025HK02Stats.cumulativeGpa10}</p>
                     <p>- Điểm trung bình tích lũy (Hệ 4): {year2025HK02Stats.cumulativeGpa4}</p>
-                    <p>- Điểm rèn luyện: - Xếp loại (RL):</p>
+                    <p>- Điểm rèn luyện: 80 - Xếp loại (RL): Tốt</p>
                   </div>
                 </div>
               </td>
