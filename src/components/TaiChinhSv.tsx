@@ -1,4 +1,4 @@
-'use client'
+﻿'use client'
 import React, { useState } from 'react';
 
 interface StudentInfo {
@@ -52,79 +52,7 @@ const TaiChinhSV: React.FC<TaiChinhSVProps> = ({
     he: "Đại học",
     loaiHinh: "Chính quy"
   },
-  hocKyList = [
-    {
-      tenHocKy: "HK01",
-      namHoc: "2025-2026",
-      tongHocPhi: 0,
-      monHoc: [
-        { maMonHoc: "CNTT1128(125)_02", tenMonHoc: "Cơ sở lập trình[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "DTKT1154(125)_08", tenMonHoc: "Kinh tế đầu tư[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "GDTC1105(125)1_01", tenMonHoc: "Bóng chuyền 3[2]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "LLNL1106(125)_11", tenMonHoc: "Kinh tế chính trị Mác - Lênin[2]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "PTKT1128(125)_07", tenMonHoc: "Kinh tế phát triển[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "PTKT1128(125)_07_TL_02", tenMonHoc: "Kinh tế phát triển[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "TKKD1102(125)_01", tenMonHoc: "Lý thuyết thống kê 2[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 },
-        { maMonHoc: "TMKQ1123(125)_09", tenMonHoc: "Kinh tế quốc tế[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0 }
-      ],
-      hinhThucThanhToan: 0,
-      phaiDong:11050000,
-      daDong:11050000,
-      canTru:0,
-      mienGiam:0,
-      conNo:0,
-      ngayDong:"20/08/2024"
-    },
-    {
-      tenHocKy: "HK02",
-      namHoc: "2024-2025",
-      tongHocPhi: 18200000,
-      monHoc: [
-        { maMonHoc: "GDTC1104(224)_19", tenMonHoc: "Bóng chuyền 2[2]", hinhThucDK: 1300000, phaiDong: 1300000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "Học phí GDQP", tenMonHoc: "Học phí GDQP", hinhThucDK: 5200000, phaiDong: 5200000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "KHMI1101(224)_28", tenMonHoc: "Kinh tế vi mô 1[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "LUCS1129(224)_06", tenMonHoc: "Pháp luật đại cương[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "QTTH1102(224)_10", tenMonHoc: "Quản trị kinh doanh 1[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "TIKT1130(224)_05", tenMonHoc: "Cơ sở dữ liệu[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "TKKD1101(224)_01", tenMonHoc: "Lý thuyết thống kê 1[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" },
-        { maMonHoc: "TOCB1110(224)_09", tenMonHoc: "Toán cho các nhà kinh tế[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "22/03/2025" }
-      ],
-      hinhThucThanhToan: 18200000,
-      phaiDong:18200000,
-      daDong:0,
-      canTru:0,
-      mienGiam:0,
-      conNo:0,
-      ngayDong:""
-    },
-    {
-      tenHocKy: "HK01", 
-      namHoc: "2024-2025",
-      tongHocPhi: 13855650,
-      monHoc: [
-        { maMonHoc: "Bảo hiểm y tế", tenMonHoc: "Bảo hiểm y tế", hinhThucDK: 1105650, phaiDong: 1105650, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "GDTC1103(124)_37", tenMonHoc: "Bóng chuyền 1[2]", hinhThucDK: 1300000, phaiDong: 1300000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "GDTC1118(124)_06", tenMonHoc: "Bóng bàn 1[2]", hinhThucDK: 1300000, phaiDong: 1300000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "Khám sức khoe", tenMonHoc: "Khám sức khoe", hinhThucDK: 300000, phaiDong: 300000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "KHMA1101(124)_27", tenMonHoc: "Kinh tế vi mô 1[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "KHMI1101(124)_31", tenMonHoc: "Kinh tế vi mô 1[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "Lệ phí kiểm tra tiếng Anh", tenMonHoc: "Lệ phí kiểm tra tiếng Anh", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "Phí bảo hiểm thân thể", tenMonHoc: "Phí bảo hiểm thân thể (tự nguyện)", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "Phí dịch vụ", tenMonHoc: "Phí dịch vụ Số liên lạc điện tử", hinhThucDK: 100000, phaiDong: 100000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "TIHT1102(124)_10", tenMonHoc: "Hệ thống thông tin quản lý[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "TOCB1101(124)_06", tenMonHoc: "Đại số[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "TOCB1101(124)_06_TL_02", tenMonHoc: "Đại số[3]", hinhThucDK: 0, phaiDong: 0, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" },
-        { maMonHoc: "TOKT1105(124)_01", tenMonHoc: "Lý thuyết xác suất[3]", hinhThucDK: 1950000, phaiDong: 1950000, daDong: 0, canTru: 0, mienGiam: 0, conNo: 0, ngayDong: "20/08/2024" }
-      ],
-      hinhThucThanhToan: 13855650,
-      phaiDong:13855650,
-      daDong:0,
-      canTru:0,
-      mienGiam:0,
-      conNo:0,
-      ngayDong:""
-    }
-  ]
+  hocKyList = []
 }) => {
   const [expandedSemesters, setExpandedSemesters] = useState<Set<string>>(new Set(['2024-2025-HK02']));
 
@@ -244,10 +172,10 @@ const TaiChinhSV: React.FC<TaiChinhSVProps> = ({
           
           <td className="text-red-600 font-bold p-2"></td>
           <td className="text-red-600 font-bold p-2">
-            {formatCurrency(43105650)}
+            {formatCurrency(87620550)}
           </td>
           <td className="text-red-600 font-bold p-2">
-            {formatCurrency(43105650)}
+            {formatCurrency(87620550)}
           </td>
           <td className="text-red-600 font-bold p-2">0</td>
           <td className="text-red-600 font-bold p-2">0</td>
